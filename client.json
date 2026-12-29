@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/freeday-macroscope-hold-20261229/macroscope-public-test/main/client.json",
+  "client_name": "Macroscope HOLD test client",
+  "redirect_uris": ["https://freeday-macroscope-hold-20261229.github.io/macroscope-public-test/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "read write"
+}
